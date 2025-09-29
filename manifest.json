@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Zhipin JSON Extractor",
+  "version": "1.0",
+  "description": "Extracts ld+json using XPath on zhipin.com",
+  "permissions": ["scripting"],
+  "icons": {
+    "128": "icons/icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.zhipin.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
